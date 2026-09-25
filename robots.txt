@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.blwgk.cn/sitemap.xml
